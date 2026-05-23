@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pixel Art Sprite"
+  short_description: "Make block-aligned pixel sprites"
+  default_prompt: "Convert this character image into a pixel-art sprite sheet matching the project frame size and block structure."
